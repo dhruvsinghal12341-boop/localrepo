@@ -6,4 +6,6 @@ int main(){
         cout<<arr[i]<<" ";
         cout<<arr[i]<<" ";
     }
+    cout<<"add button";
+
 }
